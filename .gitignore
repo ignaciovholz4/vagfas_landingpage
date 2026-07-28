@@ -6,10 +6,14 @@
 Thumbs.db
 desktop.ini
 
-# Editores
+# Editores / herramientas
 .vscode/
 .idea/
+.claude/
 *.swp
+
+# Empaquetados
+*.zip
 
 # Logs / temporales
 *.log
